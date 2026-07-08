@@ -1,0 +1,153 @@
+/* ==========================================================
+   COMPANIES
+========================================================== */
+
+.companies{
+
+    padding:60px 0;
+
+    background:#ffffff;
+
+}
+
+.companies__container{
+
+    width:min(1350px,90%);
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.companies__title{
+
+    font-size:17px;
+
+    color:#64748B;
+
+    margin-bottom:40px;
+
+    font-weight:500;
+
+}
+
+/* ==========================================================
+   LOGO STRIP
+========================================================== */
+
+.companies__logos{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:22px;
+
+}
+
+/* ========================================================== */
+
+.company-logo{
+
+    min-width:155px;
+
+    padding:18px 28px;
+
+    border-radius:16px;
+
+    background:#F8FAFC;
+
+    border:1px solid #E2E8F0;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:#64748B;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:all .35s ease;
+
+    cursor:pointer;
+
+}
+
+/* ========================================================== */
+
+.company-logo:hover{
+
+    transform:translateY(-6px);
+
+    color:#2563EB;
+
+    border-color:#60A5FA;
+
+    background:white;
+
+    box-shadow:
+
+        0 20px 45px rgba(37,99,235,.12);
+
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:900px){
+
+    .companies{
+
+        padding:50px 0;
+
+    }
+
+    .companies__logos{
+
+        gap:16px;
+
+    }
+
+    .company-logo{
+
+        min-width:130px;
+
+        font-size:16px;
+
+        padding:16px 20px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .companies__title{
+
+        font-size:15px;
+
+        margin-bottom:28px;
+
+    }
+
+    .company-logo{
+
+        min-width:115px;
+
+        padding:14px 18px;
+
+        font-size:15px;
+
+    }
+
+}

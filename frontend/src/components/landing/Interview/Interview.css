@@ -1,0 +1,876 @@
+/* ==========================================================
+   INTERVIEW SECTION
+========================================================== */
+
+.interview-section{
+    position:relative;
+    overflow:hidden;
+    padding:120px 7%;
+    background:#083891;
+    isolation:isolate;
+}
+
+/* ==========================================================
+   BACKGROUND GLOW
+========================================================== */
+
+.interview-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:800px;
+    height:800px;
+
+    left:-250px;
+    top:-250px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(93, 70, 223, 0.14),
+            transparent 68%
+        );
+
+    filter:blur(120px);
+
+    animation:floatLeft 18s ease-in-out infinite alternate;
+
+}
+
+.interview-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:760px;
+    height:760px;
+
+    right:-220px;
+    bottom:-220px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(79,140,255,.12),
+            transparent 70%
+        );
+
+    filter:blur(120px);
+
+    animation:floatRight 20s ease-in-out infinite alternate;
+
+}
+
+/* ==========================================================
+   WRAPPER
+========================================================== */
+
+.interview-wrapper{
+
+    position:relative;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1.05fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+    z-index:2;
+
+}
+
+/* ==========================================================
+   PREVIEW SIDE
+========================================================== */
+
+.interview-preview{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================================================
+   CARD
+========================================================== */
+
+.interview-card{
+
+    width:100%;
+    max-width:560px;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            rgba(20,27,42,.96),
+            rgba(12,18,31,.96)
+        );
+
+    border:1px solid rgba(255,255,255,.06);
+
+    backdrop-filter:blur(22px);
+
+    box-shadow:
+
+        0 35px 80px rgba(0,0,0,.45);
+
+    transition:.4s;
+
+}
+
+.interview-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.interview-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 24px;
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.interview-header p{
+
+    color:#aab7cf;
+
+    font-size:.9rem;
+
+}
+
+.dots{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+.dots span{
+
+    width:11px;
+    height:11px;
+
+    border-radius:50%;
+
+}
+
+.red{background:#ff5f57;}
+.yellow{background:#febc2e;}
+.green{background:#28c840;}
+
+/* ==========================================================
+   CHAT
+========================================================== */
+
+.chat-window{
+
+    padding:28px;
+
+}
+
+.ai-message,
+.user-message{
+
+    display:flex;
+
+    gap:16px;
+
+    margin-bottom:20px;
+
+}
+
+.ai-message svg,
+.user-message svg{
+
+    color:#7d7cff;
+
+    margin-top:3px;
+
+}
+
+.ai-message h4,
+.user-message h4{
+
+    color:white;
+
+    margin-bottom:6px;
+
+    font-size:1rem;
+
+}
+
+.ai-message p,
+.user-message p{
+
+    color:#8fa0bc;
+
+    line-height:1.7;
+
+    font-size:.94rem;
+
+}
+
+/* ==========================================================
+   ANALYSIS
+========================================================== */
+
+.analysis-card{
+
+    margin-top:30px;
+
+    padding:22px;
+
+    border-radius:18px;
+
+    background:#111b2d;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.analysis-top{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:20px;
+
+    color:#d7e2f8;
+
+    font-weight:600;
+
+}
+
+.score{
+
+    margin-bottom:18px;
+
+}
+
+.score p{
+
+    color:#94a4bf;
+
+    margin-bottom:8px;
+
+    font-size:.9rem;
+
+}
+
+.bar{
+
+    height:8px;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+    background:#24334d;
+
+}
+
+.bar span{
+
+    display:block;
+
+    height:100%;
+
+    border-radius:999px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #4f8cff,
+            #7b6fff,
+            #8b5cf6
+        );
+
+}
+
+/* ==========================================================
+   CONTENT
+========================================================== */
+
+.interview-content h2{
+
+    color:white;
+
+    font-size:3.5rem;
+
+    line-height:1.1;
+
+    margin-bottom:24px;
+
+    font-weight:800;
+
+}
+
+.interview-content h2 span{
+
+    background:linear-gradient(
+        90deg,
+        #4f8cff,
+        #8b5cf6
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+}
+
+.section-tag{
+
+    display:inline-block;
+
+    margin-bottom:20px;
+
+    color:#6f92ff;
+
+    font-size:.9rem;
+
+    font-weight:700;
+
+    letter-spacing:.8px;
+
+}
+
+.interview-content p{
+
+    color:#94a4bf;
+
+    font-size:1.05rem;
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================================================
+   FEATURES
+========================================================== */
+
+.interview-features{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-bottom:42px;
+
+}
+
+.interview-features div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    color:white;
+
+}
+
+.interview-features svg{
+
+    color:#7d7cff;
+
+}
+
+/* ==========================================================
+   BUTTON
+========================================================== */
+
+.interview-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:18px 34px;
+
+    border:none;
+
+    border-radius:16px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:700;
+
+    font-size:1rem;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #4f8cff,
+            #8b5cf6
+        );
+
+    box-shadow:
+
+        0 18px 40px rgba(98,92,255,.28);
+
+    transition:.35s;
+
+}
+
+.interview-btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================================
+   ANIMATIONS
+========================================================== */
+
+@keyframes floatLeft{
+
+    from{
+
+        transform:
+            translate(0,0);
+
+    }
+
+    to{
+
+        transform:
+            translate(60px,-40px);
+
+    }
+
+}
+
+@keyframes floatRight{
+
+    from{
+
+        transform:
+            translate(0,0);
+
+    }
+
+    to{
+
+        transform:
+            translate(-50px,35px);
+
+    }
+
+}
+/* ==========================================================
+   PART 3
+   FINAL POLISH
+========================================================== */
+
+
+/* ==========================================================
+   FLOATING CARD ANIMATION
+========================================================== */
+
+.interview-card{
+
+    animation:
+        interviewFloat 6s ease-in-out infinite;
+
+}
+
+@keyframes interviewFloat{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+/* ==========================================================
+   BUTTON
+========================================================== */
+
+.interview-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.interview-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:80%;
+
+    height:100%;
+
+    background:
+
+        linear-gradient(
+
+            120deg,
+
+            transparent,
+
+            rgba(255,255,255,.35),
+
+            transparent
+
+        );
+
+    transition:.8s;
+
+}
+
+.interview-btn:hover::before{
+
+    left:140%;
+
+}
+
+
+/* ==========================================================
+   FEATURE HOVER
+========================================================== */
+
+.interview-features div{
+
+    transition:.35s;
+
+}
+
+.interview-features div:hover{
+
+    transform:translateX(8px);
+
+}
+
+.interview-features svg{
+
+    transition:.35s;
+
+}
+
+.interview-features div:hover svg{
+
+    color:#8b5cf6;
+
+    transform:scale(1.12);
+
+}
+
+
+/* ==========================================================
+   ANALYSIS BAR
+========================================================== */
+
+.bar{
+
+    position:relative;
+
+}
+
+.bar span{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.bar span::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-60%;
+
+    width:40%;
+
+    height:100%;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            transparent,
+
+            rgba(255,255,255,.45),
+
+            transparent
+
+        );
+
+    animation:
+
+        scanBar 3.5s linear infinite;
+
+}
+
+@keyframes scanBar{
+
+    from{
+
+        left:-60%;
+
+    }
+
+    to{
+
+        left:140%;
+
+    }
+
+}
+
+
+/* ==========================================================
+   CHAT BUBBLES
+========================================================== */
+
+.ai-message,
+.user-message{
+
+    transition:.35s;
+
+}
+
+.ai-message:hover,
+.user-message:hover{
+
+    transform:translateX(6px);
+
+}
+
+
+/* ==========================================================
+   SOFT GLOW
+========================================================== */
+
+.interview-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-2px;
+
+    border-radius:30px;
+
+    background:
+
+        linear-gradient(
+
+            140deg,
+
+            rgba(79,140,255,.18),
+
+            transparent,
+
+            rgba(139,92,246,.18)
+
+        );
+
+    opacity:.5;
+
+    z-index:-1;
+
+}
+
+
+/* ==========================================================
+   CONTENT ANIMATION
+========================================================== */
+
+.interview-content>*{
+
+    animation:
+
+        fadeUp .8s ease forwards;
+
+}
+
+.interview-content>*:nth-child(2){
+
+    animation-delay:.08s;
+
+}
+
+.interview-content>*:nth-child(3){
+
+    animation-delay:.16s;
+
+}
+
+.interview-content>*:nth-child(4){
+
+    animation-delay:.24s;
+
+}
+
+.interview-content>*:nth-child(5){
+
+    animation-delay:.32s;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+            translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width:1100px){
+
+    .interview-wrapper{
+
+        grid-template-columns:1fr;
+
+        gap:60px;
+
+    }
+
+    .interview-preview{
+
+        order:2;
+
+    }
+
+    .interview-content{
+
+        order:1;
+
+        text-align:center;
+
+    }
+
+    .interview-content p{
+
+        margin-inline:auto;
+
+    }
+
+    .interview-features{
+
+        align-items:center;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .interview-section{
+
+        padding:90px 6%;
+
+    }
+
+    .interview-content h2{
+
+        font-size:2.6rem;
+
+    }
+
+    .interview-card{
+
+        max-width:100%;
+
+    }
+
+}

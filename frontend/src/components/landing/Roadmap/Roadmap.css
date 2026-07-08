@@ -1,0 +1,173 @@
+/* =========================
+   ROADMAP WRAPPER FIX
+========================= */
+
+.roadmap {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 8%;
+  background: #274999;
+  color: #fff;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  position: relative;
+}
+
+/* =========================
+   NODE CARD (IMPROVED)
+========================= */
+
+.node {
+  width: 280px;
+  padding: 18px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  text-align: center;
+
+  transition: 0.3s;
+  position: relative;
+}
+
+/* stronger text */
+.node h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.node p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 6px;
+}
+
+.node span {
+  display: block;
+  margin-top: 10px;
+  color: #7aa2ff;
+  font-weight: 600;
+}
+
+/* ACTIVE HIGHLIGHT */
+.node:hover {
+  transform: scale(1.05);
+  border-color: rgba(124, 92, 255, 0.8);
+  box-shadow: 0 0 25px rgba(124, 92, 255, 0.25);
+}
+
+/* =========================
+   CONNECTING LINE FIX (IMPORTANT)
+========================= */
+
+.line {
+  width: 3px;
+  height: 50px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.9),
+    rgba(255,255,255,0.2)
+  );
+
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.15);
+}
+
+/* spacing between nodes */
+.node-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.node {
+  transition: all 0.3s ease;
+}
+
+/* UNLOCKED NODE */
+.node.unlocked {
+  border: 1px solid rgba(0, 255, 150, 0.6);
+  box-shadow: 0 0 20px rgba(0, 255, 150, 0.15);
+}
+
+/* LOCKED NODE */
+.node.locked {
+  opacity: 0.4;
+  filter: grayscale(40%);
+}
+
+/* HOVER EFFECT */
+.node:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(120, 100, 255, 0.25);
+}
+
+/* STATUS TAG */
+.status {
+  margin-top: 8px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* XP BOX */
+.xp-box {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #7aa2ff;
+}
+
+.line {
+  width: 2px;
+  height: 50px;
+  background: rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+/* ACTIVE PATH LINE */
+.active-line {
+  background: linear-gradient(to bottom, #00ff99, #7c4dff);
+  box-shadow: 0 0 15px rgba(0,255,150,0.3);
+}
+
+.glow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00ff99;
+  margin: 8px auto 0;
+  box-shadow: 0 0 10px #00ff99;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.6; }
+  100% { transform: scale(1); opacity: 1; }
+}

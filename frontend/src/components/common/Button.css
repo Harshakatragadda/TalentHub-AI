@@ -1,0 +1,195 @@
+.th-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    border-radius: var(--radius-lg);
+
+    transition: var(--transition-normal);
+
+    user-select: none;
+
+}
+
+.th-btn:hover {
+
+    box-shadow: var(--shadow-md);
+
+}
+
+.th-btn:active {
+
+    transform: scale(.98);
+
+}
+
+/* ===========================
+   Variants
+=========================== */
+
+.th-btn-primary {
+
+    background: var(--primary);
+
+    color: white;
+
+}
+
+.th-btn-primary:hover {
+
+    background: var(--primary-dark);
+
+}
+
+.th-btn-secondary {
+
+    background: var(--secondary);
+
+    color: white;
+
+}
+
+.th-btn-outline {
+
+    border: 2px solid var(--primary);
+
+    color: var(--primary);
+
+    background: transparent;
+
+}
+
+.th-btn-outline:hover {
+
+    background: rgba(37,99,235,.08);
+
+}
+
+.th-btn-ghost {
+
+    background: transparent;
+
+    color: var(--text-primary);
+
+}
+
+.th-btn-ghost:hover {
+
+    background: rgba(0,0,0,.05);
+
+}
+
+.th-btn-danger {
+
+    background: var(--danger);
+
+    color: white;
+
+}
+
+.th-btn-success {
+
+    background: var(--success);
+
+    color: white;
+
+}
+
+/* ===========================
+   Sizes
+=========================== */
+
+.th-btn-sm {
+
+    padding: 8px 16px;
+
+    font-size: .9rem;
+
+}
+
+.th-btn-md {
+
+    padding: 12px 22px;
+
+    font-size: 1rem;
+
+}
+
+.th-btn-lg {
+
+    padding: 16px 32px;
+
+    font-size: 1.05rem;
+
+}
+
+/* ===========================
+   Width
+=========================== */
+
+.th-btn-full {
+
+    width: 100%;
+
+}
+
+/* ===========================
+   Disabled
+=========================== */
+
+.th-btn-disabled {
+
+    opacity: .6;
+
+    cursor: not-allowed;
+
+}
+
+/* ===========================
+   Spinner
+=========================== */
+
+.th-spinner {
+
+    width: 18px;
+
+    height: 18px;
+
+    border-radius: 50%;
+
+    border: 2px solid rgba(255,255,255,.4);
+
+    border-top-color: white;
+
+    animation: spin .8s linear infinite;
+
+}
+
+@keyframes spin {
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+.th-btn-icon {
+
+    display: flex;
+
+    align-items: center;
+
+}

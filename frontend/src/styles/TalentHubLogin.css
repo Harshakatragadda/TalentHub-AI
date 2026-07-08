@@ -1,0 +1,1146 @@
+/* ==========================================================
+   TALENTHUB AI
+   AUTHENTICATION DESIGN SYSTEM
+   VERSION 4.0
+==========================================================*/
+
+/*==========================================================
+                    LOGIN PAGE
+==========================================================*/
+
+.th-login-page{
+
+    position:relative;
+
+    width:100%;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+
+/*==========================================================
+                    BACKGROUND OVERLAY
+==========================================================*/
+
+.th-login-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(6,10,20,.08),
+            rgba(8,14,30,.18),
+            rgba(8,12,24,.38)
+        );
+
+}
+
+/*==========================================================
+                    AMBIENT GLOW
+==========================================================*/
+
+.th-login-glow{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    filter:blur(140px);
+
+}
+
+.glow-1{
+
+    width:540px;
+
+    height:540px;
+
+    top:-170px;
+
+    right:-170px;
+
+    background:rgba(82,130,255,.18);
+
+}
+
+.glow-2{
+
+    width:460px;
+
+    height:460px;
+
+    left:-140px;
+
+    bottom:-160px;
+
+    background:rgba(126,96,255,.14);
+
+}
+
+/*==========================================================
+                    PAGE LAYOUT
+==========================================================*/
+
+.th-login-container{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 8%;
+
+}
+
+.th-login-left{
+
+    flex:1;
+
+}
+
+.th-login-right{
+
+    width:540px;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+/*==========================================================
+                    LOGIN CARD
+==========================================================*/
+
+.th-login-card{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:510px;
+
+    height:720;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:48px;
+
+    overflow:hidden;
+
+    border-radius:32px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(22,36,72,.76),
+            rgba(10,18,42,.68)
+        );
+
+    border:1px solid rgba(255,255,255,.14);
+
+    backdrop-filter:blur(30px);
+
+    -webkit-backdrop-filter:blur(30px);
+
+    box-shadow:
+
+        0 45px 120px rgba(0,0,0,.42);
+
+}
+
+/*==========================================================
+                GLASS REFLECTION
+==========================================================*/
+
+.th-login-card-reflection{
+
+    position:absolute;
+
+    top:-35%;
+
+    left:-70%;
+
+    width:200px;
+
+    height:185%;
+
+    pointer-events:none;
+
+    filter:blur(2px);
+
+    transform:rotate(20deg);
+
+    background:
+        linear-gradient(
+
+            90deg,
+
+            transparent,
+
+            rgba(255,255,255,.04),
+
+            rgba(255,255,255,.20),
+
+            rgba(255,255,255,.04),
+
+            transparent
+
+        );
+
+    animation:glassReflection 8s linear infinite;
+
+}
+
+/*==========================================================
+                    INNER GLOW
+==========================================================*/
+
+.th-login-card-glow{
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:32px;
+
+    background:
+
+        radial-gradient(
+
+            circle at top right,
+
+            rgba(120,170,255,.14),
+
+            transparent 65%
+
+        );
+
+    pointer-events:none;
+
+}
+
+/*==========================================================
+                    LOGO
+==========================================================*/
+
+.th-login-logo{
+
+    position:relative;
+
+    z-index:5;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-bottom:46px;
+
+    font-size:40px;
+
+    font-weight:800;
+
+    letter-spacing:-1.5px;
+
+    color:#FFFFFF;
+
+}
+
+.th-login-logo span{
+
+    color:#79A7FF;
+
+    text-shadow:
+
+        0 0 18px rgba(121,167,255,.45);
+
+}
+
+/*==========================================================
+                    LOGIN FORM
+==========================================================*/
+
+.th-login-form{
+
+    position:relative;
+
+    z-index:5;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+
+}
+
+/*==========================================================
+                    INPUT GROUP
+==========================================================*/
+
+.th-input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.th-input-group label{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    letter-spacing:.3px;
+
+    color:rgba(255,255,255,.90);
+
+}
+
+/*==========================================================
+                    INPUT BOX
+==========================================================*/
+
+.th-input{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    width:100%;
+
+    height:62px;
+
+    padding:0 20px;
+
+    border-radius:18px;
+
+    background:
+
+        rgba(255,255,255,.06);
+
+    border:
+
+        1px solid rgba(255,255,255,.10);
+
+    transition:
+
+        .35s ease;
+
+    overflow:hidden;
+
+}
+
+/*==========================================================
+                    INPUT HOVER
+==========================================================*/
+
+.th-input:hover{
+
+    border-color:
+
+        rgba(121,167,255,.35);
+
+    background:
+
+        rgba(255,255,255,.075);
+
+}
+
+/*==========================================================
+                    INPUT FOCUS
+==========================================================*/
+
+.th-input:focus-within{
+
+    border-color:
+
+        #79A7FF;
+
+    background:
+
+        rgba(255,255,255,.08);
+
+    box-shadow:
+
+        0 0 0 3px rgba(121,167,255,.18),
+
+        0 0 35px rgba(121,167,255,.16);
+
+}
+
+/*==========================================================
+                    INPUT ICON
+==========================================================*/
+
+.th-input-icon{
+
+    color:
+
+        rgba(255,255,255,.58);
+
+    flex-shrink:0;
+
+    transition:.35s;
+
+}
+
+.th-input:focus-within .th-input-icon{
+
+    color:#79A7FF;
+
+}
+
+/*==========================================================
+                    INPUT
+==========================================================*/
+
+.th-input input{
+
+    flex:1;
+
+    margin-left:16px;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:#FFFFFF;
+
+    font-size:17px;
+
+    font-weight:500;
+
+    letter-spacing:.2px;
+
+}
+
+/*==========================================================
+                PLACEHOLDER
+==========================================================*/
+
+.th-input input::placeholder{
+
+    color:
+
+        rgba(255,255,255,.42);
+
+    font-size:16px;
+
+}
+
+/*==========================================================
+                    PASSWORD EYE
+==========================================================*/
+
+.th-eye{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:38px;
+
+    height:38px;
+
+    border-radius:50%;
+
+    background:transparent;
+
+    border:none;
+
+    color:rgba(255,255,255,.55);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.th-eye:hover{
+
+    color:#79A7FF;
+
+    background:
+
+        rgba(255,255,255,.08);
+
+}
+
+/*==========================================================
+                LOGIN OPTIONS
+==========================================================*/
+
+.th-login-options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:-4px;
+
+}
+
+/*==========================================================
+                REMEMBER ME
+==========================================================*/
+
+.remember{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:15px;
+
+    color:rgba(255,255,255,.76);
+
+    cursor:pointer;
+
+}
+
+.remember input{
+
+    width:16px;
+
+    height:16px;
+
+    accent-color:#79A7FF;
+
+}
+
+/*==========================================================
+                FORGOT PASSWORD
+==========================================================*/
+
+.th-forgot-link{
+
+    font-size:15px;
+
+    color:rgba(255,255,255,.70);
+
+    transition:.3s;
+
+}
+
+.th-forgot-link:hover{
+
+    color:#79A7FF;
+
+}
+/*==========================================================
+                    SIGN IN BUTTON
+==========================================================*/
+
+.th-login-button{
+
+    position:relative;
+
+    overflow:hidden;
+
+    width:100%;
+
+    height:62px;
+
+    margin-top:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4F7CFF,
+            #6A5BFF
+        );
+
+    color:#FFFFFF;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    letter-spacing:.4px;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 18px 35px rgba(79,124,255,.28);
+
+}
+
+.th-login-button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 22px 45px rgba(79,124,255,.38);
+
+}
+
+/* Moving Shine */
+
+.th-login-button::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-140%;
+
+    width:60%;
+
+    height:100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.35),
+            transparent
+        );
+
+    transform:skewX(-25deg);
+
+    transition:.8s;
+
+}
+ 
+.th-login-button:hover::before{
+
+    left:160%;
+
+}
+
+/*==========================================================
+                    SOCIAL LOGIN
+==========================================================*/
+
+.th-social-login{
+
+    margin-top:30px;
+
+}
+
+/*==========================================================
+                    DIVIDER
+==========================================================*/
+
+.th-divider{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:24px;
+
+}
+
+.th-divider span{
+
+    flex:1;
+
+    height:1px;
+
+    background:
+        rgba(255,255,255,.12);
+
+}
+
+.th-divider p{
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:rgba(255,255,255,.58);
+
+}
+
+/*==========================================================
+                GOOGLE BUTTON
+==========================================================*/
+
+
+
+.th-google-button{
+
+    width:100%;
+
+    height:58px;
+
+    margin-top:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:0 22px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    cursor:pointer;
+
+    transition:all .35s ease;
+
+}
+
+.th-google-button:hover{
+
+    background:rgba(255,255,255,.10);
+
+    border-color:rgba(120,170,255,.35);
+
+    transform:translateY(-2px);
+
+    box-shadow:0 12px 28px rgba(79,124,255,.18);
+
+}
+
+.th-google-left{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.th-google-icon{
+
+    width:22px;
+
+    height:22px;
+
+    object-fit:contain;
+
+    flex-shrink:0;
+
+}
+
+.th-google-left span{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#FFFFFF;
+
+}
+
+/*==========================================================
+                GOOGLE ICON
+==========================================================*/
+
+.th-google-left svg{
+
+    width:22px;
+
+    height:22px;
+
+    flex-shrink:0;
+
+}
+
+.th-google-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.th-google-left span{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#FFFFFF;
+
+}
+
+.th-google-button svg:last-child{
+
+    width:18px;
+
+    height:18px;
+
+    color:rgba(255,255,255,.75);
+
+    transition:.3s ease;
+
+}
+
+.th-google-button:hover svg:last-child{
+
+    transform:translateX(4px);
+
+    color:#FFFFFF;
+
+}
+
+/*==========================================================
+                AUTH SWITCH
+==========================================================*/
+
+.th-auth-switch{
+
+    margin-top:34px;
+
+    padding-top:24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:12px;
+
+    border-top:
+        1px solid rgba(255,255,255,.08);
+
+}
+
+.th-auth-switch p{
+
+    font-size:15px;
+
+    color:rgba(255,255,255,.60);
+
+}
+
+.th-signup-link{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:none;
+
+    border:none;
+
+    color:#79A7FF;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+.th-signup-link:hover{
+
+    color:#FFFFFF;
+
+    transform:translateY(-2px);
+
+}
+
+/*==========================================================
+                GLASS REFLECTION ANIMATION
+==========================================================*/
+
+@keyframes glassReflection{
+
+    0%{
+
+        transform:
+            translateX(-260px)
+            rotate(20deg);
+
+    }
+
+    100%{
+
+        transform:
+            translateX(980px)
+            rotate(20deg);
+
+    }
+
+}
+
+/*==========================================================
+                WATER DROPS
+==========================================================*/
+
+.th-login-waterdrops{
+
+    display:none;
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+.drop{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            rgba(255,255,255,.95),
+            rgba(255,255,255,.28) 35%,
+            rgba(255,255,255,.08) 70%,
+            transparent
+        );
+
+    border:1px solid rgba(255,255,255,.16);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+
+        inset -3px -3px 6px rgba(255,255,255,.10),
+
+        inset 3px 3px 8px rgba(0,0,0,.12),
+
+        0 8px 18px rgba(0,0,0,.20);
+
+}
+
+.drop::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:35%;
+
+    height:35%;
+
+    top:18%;
+
+    left:18%;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.95);
+
+    filter:blur(1px);
+
+}
+
+/*==========================================================
+                    DEFAULT TEXT
+==========================================================*/
+
+.th-login-card,
+
+.th-login-card h1,
+
+.th-login-card h2,
+
+.th-login-card h3,
+
+.th-login-card p,
+
+.th-login-card span,
+
+.th-login-card label,
+
+.th-login-card a{
+
+    color:#FFFFFF;
+
+}
+
+.th-login-card input{
+
+    color:#FFFFFF;
+
+}
+
+.th-login-card input::placeholder{
+
+    color:rgba(255,255,255,.42);
+
+}
+
+/*==========================================================
+                RESPONSIVE
+==========================================================*/
+
+@media(max-width:1200px){
+
+    .th-login-container{
+
+        justify-content:center;
+
+        padding:40px;
+
+    }
+
+    .th-login-left{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .th-login-container{
+
+        padding:24px;
+
+    }
+
+    .th-login-card{
+
+        width:100%;
+
+        max-width:100%;
+
+        height:auto;
+
+        min-height:680px;
+
+        padding:36px;
+
+        border-radius:28px;
+
+    }
+
+    .th-login-logo{
+
+        font-size:34px;
+
+    }
+
+    .th-input{
+
+        height:58px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .th-login-card{
+
+        padding:28px;
+
+        min-height:auto;
+
+    }
+
+    .th-login-logo{
+
+        font-size:30px;
+
+    }
+
+    .th-input{
+
+        height:54px;
+
+    }
+
+    .th-login-button{
+
+        height:56px;
+
+    }
+
+    .th-google-button{
+
+        height:56px;
+
+    }
+
+}
+
+/*==========================================================
+                    END
+==========================================================*/
